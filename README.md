@@ -1,10 +1,12 @@
 # LEESY-X
 
+Human-AI Engineering undergraduate at Sangmyung University
+
 **Trustworthy AI · Model interpretability · Language model evaluation**
 
 I’m interested in how to evaluate the explanations models give and use that evidence to guide human review.
 
-[한국어](#한국어)
+[Portfolio](https://unruly-dry-73b.notion.site/2b43234059b9806c86f0cf79501b0bf6) · [Email](mailto:leesunyeok@gmail.com) · [한국어](#한국어)
 
 ## Research questions
 
