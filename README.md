@@ -1,31 +1,42 @@
 # Seonyeok Lee · 이선역
 
-I study Human-AI Engineering at Sangmyung University. I’m interested in how people check an AI system’s work, whether that means replaying a few seconds of a call or finding the sentence behind a headline.
+I study Human-AI Engineering at Sangmyung University. I’m interested in how people check what an AI model tells them. In two of my projects, that meant making it easy to replay part of a phone call or find the sentence behind a news headline.
 
 [Portfolio](https://unruly-dry-73b.notion.site/2b43234059b9806c86f0cf79501b0bf6) · [LinkedIn](https://www.linkedin.com/in/leeseonyeok/) · [Email](mailto:leesunyeok@gmail.com)
 
-## Selected projects
+## Korean headline verification
 
-### Umsal · 엄살
+I tested two headlines for each of 120 fictional news articles. One matched the article. The other changed a detail like a number or who qualified for a benefit.
 
-“요즘 밤에 자꾸 깨네.” 지난 통화에서 들은 이 한마디를 기억했다가 다음에 “요즘 잠은 좀 어떠세요?”라고 물어볼 수 있도록 만든 Android 앱입니다. 휴대폰에서 통화를 요약하고, 요약의 근거가 된 대화를 다시 들을 수 있습니다.
+I set aside 60 of the 240 headlines for human review and counted how many misleading ones slipped through. With either A.X or Phi-4-mini doing a second check, no misleading headlines slipped through in the original order. When I reversed the order, one slipped through in each run.
 
-7인 팀의 팀장 겸 PM으로 서비스 기획과 모델 평가, Android 앱 통합과 실기기 테스트를 맡았습니다. 같은 62.1초 녹음을 갤럭시 Z 플립7에서 처리하는 시간을 86.43초에서 37.73초로 줄였습니다.
+[Experiment code](https://github.com/LEESY-X/korean-headline-verifier-study) · [Results](https://github.com/LEESY-X/korean-headline-verifier-study/blob/main/results.md)
 
-[발표 자료 13장 · PDF](https://github.com/LEESY-X/LEESY-X/blob/main/umsal-presentation.pdf) · [프로젝트 후기](https://www.linkedin.com/feed/update/urn:li:activity:7540808486809600000/)
+## HEX · 제목을 다시 읽다
 
-### HEX · 제목을 다시 읽다
+A headline promises ₩200,000. The article says “up to ₩200,000.” In HEX, you record your first impression, check the relevant passage, then decide whether to change your answer.
 
-본문의 ‘최대 20만 원’이 제목에서 ‘20만 원’으로 바뀌면 독자는 어떻게 받아들일까요? HEX에서는 먼저 제목과 본문을 읽고 판단을 남긴 뒤, 근거 문장을 확인하고 처음 생각이 달라졌는지 기록합니다.
+I led a team of six and planned how we’d use AI in the review process. We placed fifth out of 38 teams at TRAITHON 2026 and received the AI System Lifecycle Process Award.
 
-6인 팀에서 팀장과 AI 기획을 맡았습니다. TRAITHON 2026에서 38개 팀 중 5위로 AI System Lifecycle Process Award를 받았습니다.
+[Try the demo](https://leesy-x.github.io/hex-review-demo/) · [Demo code](https://github.com/LEESY-X/hex-review-demo) · [Competition recap](https://www.linkedin.com/feed/update/urn:li:activity:7540826088420315138/)
 
-[가상 기사로 체험하기](https://leesy-x.github.io/hex-review-demo/) · [데모 코드](https://github.com/LEESY-X/hex-review-demo) · [대회 후기](https://www.linkedin.com/feed/update/urn:li:activity:7540826088420315138/)
+## Umsal · 엄살
 
-### Solar Wind Forecasting · 천문우주 AI 경진대회 지구상
+If a family member mentions they’ve been waking up at night, you might want to ask how they’re sleeping the next time you call. Umsal summarizes calls on your Android phone and lets you replay the part of the conversation behind each summary.
 
-태양 코로나 영상 20장과 과거 태양풍 속도 관측값 20개로 6시간 뒤부터 72시간 뒤까지의 태양풍 속도를 예측했습니다. 검증 데이터로 앙상블 구성을 정한 뒤 테스트 데이터에 적용했습니다.
+I led our seven-person team as PM, evaluated models, and integrated them into the Android app. During testing on a Galaxy Z Flip7, I cut processing time for the same 62.1-second recording from 86.43 seconds to 37.73 seconds.
 
-3인 팀을 이끌며 모델을 함께 개발하고 실험 재현과 최종 제출을 맡았습니다. 제3회 천문우주 AI 경진대회에서 리더보드 7위, 코드와 재현성 검증 후 **최종 2위(지구상)**를 기록했습니다.
+[Slides (PDF)](https://github.com/LEESY-X/LEESY-X/blob/main/umsal-presentation.pdf) · [Project notes](https://www.linkedin.com/feed/update/urn:li:activity:7540808486809600000/)
 
-[학습·검증 노트북](https://github.com/LEESY-X/solar-wind-forecast/blob/main/solar-wind.ipynb) · [저장소](https://github.com/LEESY-X/solar-wind-forecast)
+## Solar wind forecasting · 태양풍 예측
+
+Our three-person team used 20 images of the Sun’s corona and 20 past wind speed readings to forecast solar wind speeds 6 to 72 hours ahead. I led the team, worked on the models, and checked that we could reproduce the results before submitting.
+
+We ranked seventh on the leaderboard. After the judges reviewed our code and checked reproducibility, we finished second (지구상) in the 3rd Astronomy and Space AI Competition (제3회 천문우주 AI 경진대회).
+
+[Training notebook](https://github.com/LEESY-X/solar-wind-forecast/blob/main/solar-wind.ipynb) · [Repository](https://github.com/LEESY-X/solar-wind-forecast)
+
+## Small tools
+
+- [Tuition Clock · 등록금 시계](https://leesy-x.github.io/tuition-clock/) spreads your tuition over the semester and shows the running total, second by second.
+- [Galaxy Book Widget](https://github.com/LEESY-X/galaxy-book-widget) shows CPU, memory, battery, and network activity in a small Windows widget for the Galaxy Book3 Pro.
